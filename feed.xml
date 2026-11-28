@@ -5,6 +5,23 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
+    <title>Version 5.9.1</title>
+    <link>https://getyummy.app/feed.xml</link>
+    <description>
+        <![CDATA[
+        <li>Twitter: improved extraction</li>
+                <li>Youtube: various improvements and fixes</li>
+                <li>Facebook: better age-restricted content detection</li>
+                <li>DRTV: improved extractor</li>
+    ]]>
+    </description>
+    <pubDate>Sat, 28 Nov 2026 12:27:20 +0100</pubDate>
+    <sparkle:version>5810</sparkle:version>
+    <sparkle:shortVersionString>5.9.1</sparkle:shortVersionString>
+    <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+    <enclosure url='https://github.com/YummyVideos/yummy/releases/download/5.9.1/Yummy.zip' length='141971191' type='application/octet-stream' sparkle:edSignature='GUP/uiM7Y2gIxOKCgtCQVSMkOSlZxO8qZ4FyF2gQNhFN8RVmNU5CfudqqQ4UeUNDpnt79/1tTP7Xw+9EzHbdBQ=='/>
+</item>
+        <item>
     <title>Version 5.9.0</title>
     <link>https://getyummy.app/feed.xml</link>
     <description>
@@ -22,7 +39,7 @@
     <sparkle:version>5809</sparkle:version>
     <sparkle:shortVersionString>5.9.0</sparkle:shortVersionString>
     <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-    <enclosure url='https://github.com/YummyVideos/yummy/releases/download/5.9.0/Yummy.zip' length='141969517' type='application/octet-stream' sparkle:edSignature='yNZjQ6wFc+SzTG+gyBGpdkLFMKZ4RbC1qXotdBgRjq/tbKSMNIrcpO/usA7IuQgx7GMPnclHdbKEjueD8il4AQ=='/>
+    <enclosure url='https://cdn.getyummy.app/feed.xml/download/yummy-5.9.0.zip' length='141969517' type='application/octet-stream' sparkle:edSignature='yNZjQ6wFc+SzTG+gyBGpdkLFMKZ4RbC1qXotdBgRjq/tbKSMNIrcpO/usA7IuQgx7GMPnclHdbKEjueD8il4AQ=='/>
 </item>
         <item>
     <title>Version 5.8.8</title>
